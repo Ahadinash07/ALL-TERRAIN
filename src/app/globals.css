@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-forest-green: #173F2B;
+  --color-deep-green: #102D20;
+  --color-pine-obsidian: #0C2318;
+  --color-natural-beige: #F4F1E8;
+  --color-warm-linen: #FAF8F3;
+  --color-safety-orange: #F28C28;
+  --color-safety-orange-hover: #DC7814;
+  --color-charcoal: #252525;
+  --color-muted-grey: #6B7280;
+  --color-whatsapp-green: #25D366;
+
+  --font-heading: var(--font-poppins), var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+  --font-body: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 84px;
+  }
+
+  body {
+    background-color: #ffffff;
+    color: #252525;
+    font-family: var(--font-body);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-heading);
+    letter-spacing: -0.022em;
+  }
+
+  *:focus-visible {
+    outline: 3px solid #F28C28;
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
